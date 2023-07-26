@@ -5,7 +5,7 @@ However, our SDK was structured for Client Side Rendering while Next.js works by
 Below you will find an example of dynamic import code of a component available in our SDK - the Payment Brick.
 
 `index.tsx` Example
-```js
+```tsx
 import Head from "next/head";
 import styles from "../styles/Home.module.css";
 import dynamic from "next/dynamic";
@@ -29,7 +29,7 @@ export default function Home() {
 }
 ```
 `checkoutMercadoPago.tsx` Example
-```js
+```tsx
 import { initMercadoPago, Payment } from "@mercadopago/sdk-react";
 
 initMercadoPago("<YOUR_PUBLIC_KEY>");
